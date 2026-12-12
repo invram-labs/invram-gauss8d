@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invram-gauss8d"
+version = "0.1.0"
+description = "Open Apache-2.0 .g8d v1 binary checkpoint format specification and pure-PyTorch Gauss8D-AbsVQ + 1H Error-Highway reference reader"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "torch>=2.1.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["invram_gauss8d*"]
